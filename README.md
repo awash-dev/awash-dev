@@ -1,41 +1,48 @@
 <div align="center">
-  <h1 align="center">👋 Hi, I'm Awash D3v</h1>
-  <p align="center">
-    <strong>Backend Engineer • Systems Programmer • Cloud Architect</strong>
-  </p>
-  
-  <p align="center">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=16&duration=2500&pause=1000&color=0066FF&center=true&vCenter=true&width=500&lines=Rust+Systems+Programming;Go+Microservices;Scalable+Backend+Architecture;Cloud+Native+Infrastructure" alt="Typing SVG" />
-  </p>
+
+# Hi, I'm Awash D3v 👋
+
+**Backend • Cloud • Systems • AI/ML • Web3 Engineer • Computer Science Student**
+
+
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&duration=2500&pause=1000&color=2E2EFF&center=true&vCenter=true&width=500&lines=Backend+Engineering;Cloud+Infrastructure;Systems+Programming+in+Rust+%26+C%2B%2B;AI+%26+Machine+Learning;Web3+%26+Smart+Contracts" alt="Typing banner" />
+
 </div>
 
 ---
 
-### 🛠️ Tech Stack
+### About Me
+
+- **Backend:** APIs and services with Go, Django, FastAPI and Laravel
+- **Cloud:** containers and infrastructure with AWS, Docker, Kubernetes and Terraform
+- **Systems:** low-level programming with Rust and C++
+- **Web3:** smart contracts with Solidity and storage with IPFS
+
+---
+
+### Tech Stack
 
 **Languages**  
-<img src="https://skillicons.dev/icons?i=rust,go,py,ts" />
+<img src="https://skillicons.dev/icons?i=rust,cpp,go,py,java,ts,php,dart,solidity" />
+
+**Backend**  
+<img src="https://skillicons.dev/icons?i=django,fastapi,laravel,nodejs" />
+
+**AI / ML**  
+<img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow" />
+
+**Web3**  
+<img src="https://skillicons.dev/icons?i=solidity,ipfs" />
 
 **Cloud & DevOps**  
 <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform" />
 
 **Databases**  
-<img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,mysql" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" />
 
 **Frontend & Mobile**  
-<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs,expo" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,flutter,expo" />
 
----
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/awash-dev/awash-dev/output/github-snake-dark.svg" alt="GitHub Snake" width="100%" />
-</div>
-
----
-
-<div align="center">
-  <a href="https://portfolios.pro.et" target="_blank">Portfolio</a> • 
-  <a href="https://mame.pro.et" target="_blank">Blog</a> • 
-  <a href="mailto:mtcoder42@gmail.com">Email</a> • 
-  <a href="https://github.com/awash-dev">GitHub</a>
-</div>
+[Portfolio](https://portfolios.pro.et) • [Blog](https://mame.pro.et) • [Email](mailto:mtcoder42@gmail.com) • [GitHub](https://github.com/awash-dev)
